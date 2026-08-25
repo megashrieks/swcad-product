@@ -20,4 +20,7 @@ defineComponent({
   render: function (ctx, iconName) {
     return frame.render(ctx, iconName, icons);
   },
+  ports: function (ctx) {
+    return frame.ports(ctx);
+  },
 });

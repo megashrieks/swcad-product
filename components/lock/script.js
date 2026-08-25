@@ -5,4 +5,7 @@ defineComponent({
   render: function (ctx) {
     return chassis.render(ctx, 'lock');
   },
+  ports: function (ctx) {
+    return chassis.ports(ctx);
+  },
 });

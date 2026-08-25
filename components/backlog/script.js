@@ -5,4 +5,7 @@ defineComponent({
   render: function (ctx) {
     return chassis.render(ctx, 'backlog');
   },
+  ports: function (ctx) {
+    return chassis.ports(ctx);
+  },
 });
